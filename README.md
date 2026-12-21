@@ -1,6 +1,6 @@
 # msstorelib
 
-![Kotlin](https://img.shields.io/badge/kotlin-2.4.21-blue.svg?logo=kotlin)
+![Kotlin](https://img.shields.io/badge/kotlin-2.5.0-blue.svg?logo=kotlin)
 ![Java 25+](https://img.shields.io/badge/Java-25%2B-gray.svg?style=flat)
 [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-gray?&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/StefanOltmann)
 
@@ -24,7 +24,7 @@ repositories {
 }
 
 dependencies {
-    implementation("de.stefan-oltmann:msstorelib:0.7.1")
+    implementation("de.stefan-oltmann:msstorelib:0.8.0")
 }
 ```
 
